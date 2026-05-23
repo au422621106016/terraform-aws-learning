@@ -1,0 +1,3 @@
+bucket = "terraform-course-bucket-jaya-prakash"
+key    = "04-backends/dev/state.tfstate"
+region = "us-east-1"
